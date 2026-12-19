@@ -11,7 +11,7 @@ makes a phone's contact search answer before you finish typing: about 8 to 13
 comparisons for five thousand names instead of five thousand. The sorting is the cost
 you pay once; the searching is what you do all day.
 
-Live page: *(added once the page is serving)*
+Live page: https://hamza44ahmed55.github.io/12-contact-search/
 
 ## What it does
 
